@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">واجهة برو</string>
+    <string name="accent">لون التمييز</string>
+    <string name="c_cyan">سماوي</string>
+    <string name="c_gold">ذهبي</string>
+    <string name="c_pink">وردي</string>
+    <string name="c_green">أخضر</string>
+    <string name="c_orange">برتقالي</string>
+</resources>
